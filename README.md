@@ -19,9 +19,6 @@ A software engineer who builds things for the love of it: web, mobile, and latel
 
 Lately my keyboard is mostly for prompts and code review. The agents do the typing; I do the worrying! Not a born vibecoder, though. Coded everything by hand from year 5 B.C. _(before claude)_.
 
-**Building now**
-- [Runway](https://github.com/stackoverprof/runway): A cockpit for running a fleet of coding agents that helps you unleash 100x productivity. Written in Swift.
-- Some handy npm libraries: [use-shared-state](https://github.com/stackoverprof/use-shared-state), [say-dictionary](https://github.com/stackoverprof/say-dictionary) and [content-expose](https://github.com/stackoverprof/content-expose).
 
 CS @ Universitas Gadjah Mada · [Email](mailto:r.bintangbagus@gmail.com)
 
