@@ -19,6 +19,12 @@ A software engineer who builds things for the love of it: web, mobile, and latel
 
 Lately my keyboard is mostly for prompts and code review. The agents do the typing; I do the worrying! Not a born vibecoder, though. Coded everything by hand from year 5 B.C. _(before claude)_.
 
+Sometimes I also get on a stage. These are my [keynotes](https://github.com/stackoverprof/keynotes):
+
+<p align="center">
+    <a href="https://github.com/stackoverprof/keynotes/blob/main/you-are-the-bottleneck/README.md"><img src="https://raw.githubusercontent.com/stackoverprof/keynotes/main/you-are-the-bottleneck/assets/01.png" alt="You Are the Bottleneck, 2027" width="49%"></a>
+    <a href="https://github.com/stackoverprof/keynotes/blob/main/front-end-101/README.md"><img src="https://raw.githubusercontent.com/stackoverprof/keynotes/main/front-end-101/assets/01.png" alt="Front End 101, 2021" width="49%"></a>
+</p>
 
 CS @ Universitas Gadjah Mada · [Email](mailto:r.bintangbagus@gmail.com)
 
